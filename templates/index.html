@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title> ISL Translator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 60px;
+        }
+
+        h1 {
+            color: green;
+        }
+
+        input {
+            width: 300px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #result img {
+            width: 120px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TITLE -->
+    <h1> ISL Translator </h1>
+
+    <!-- SEARCH BOX -->
+    <input type="text" id="textInput" placeholder="Enter text...">
+
+    <!-- CONVERT BUTTON -->
+    <button onclick="convert()">Convert</button>
+
+    <!-- RESULT ONLY -->
+    <div id="result"></div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
